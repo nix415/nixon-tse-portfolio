@@ -74,8 +74,8 @@ export default function Hero() {
                 <img
                   src="/headshot.jpg"
                   alt="Nixon Tse portrait"
-                  className="h-full w-full object-cover scale-[1.7]"
-                  style={{ objectPosition: "50% 18%", transformOrigin: "center 24%" }}
+                  className="h-full w-full object-cover scale-[2.1]"
+                  style={{ objectPosition: "50% 18%", transformOrigin: "center 34%" }}
                   loading="eager"
                 />
               </div>
